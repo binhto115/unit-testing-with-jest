@@ -1,0 +1,21 @@
+{
+    "name": "unit-test-with-jest",
+    "version": "1.0.0",
+    "description": "IA 5: Unit Tests with Jest",
+    "main": "module.js",
+    "type": "module",
+    "scripts": {
+        "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
+    },
+    "jest": {
+        "transform": {}
+    },
+    "author": "Binh To",
+    "license": "ISC",
+    "dependencies": {
+        "jest": "^30.2.0"
+    },
+    "devDependencies": {
+        "cross-env": "^10.1.0"
+    }
+}
